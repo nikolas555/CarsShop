@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "932017017250",
+    "firebase_url": "https://carslist-97dd5-default-rtdb.firebaseio.com",
+    "project_id": "carslist-97dd5",
+    "storage_bucket": "carslist-97dd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932017017250:android:1cb380a33da0a93c86e2fb",
+        "android_client_info": {
+          "package_name": "com.example.carsshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuBXPzGM3o6qMQtDmYN93txlu_c-0YjwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
